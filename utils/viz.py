@@ -1,9 +1,6 @@
 #可视化工具
 import plotly.express as px
 import plotly.graph_objects as go
-import plotly.figure_factory as ff
-import pandas as pd
-import streamlit as st
 
 def create_correlation_heatmap(df, numeric_columns, title):
     #创建相关性热力图

@@ -45,6 +45,13 @@ section = st.sidebar.radio(
     ["Project Introduction", "Data Overview", "Deep Analysis", "Conclusion and Recommendations"]
 )
 
+st.sidebar.title("Information")
+st.sidebar.write("Student：XiaoYang Zou")
+st.sidebar.write("Email：xiaoyang.zou@efrei.net")
+st.sidebar.write("Data source：")
+st.sidebar.write("https://www.kaggle.com/datasets/ayeshaseherr/student-performance/data")
+st.sidebar.write("github URL:https://github.com/ZXY-FAN/Student-Score-Analysis-Table")
+
 # 数据加载
 with st.spinner('Data loading in progress...'):
     df = get_data()
@@ -58,11 +65,3 @@ elif section == "Deep Analysis":
     analysis.show_analysis(df)
 elif section == "Conclusion and Recommendations":
     conclusions.show_conclusions(df)
-
-st.sidebar.title("Information")
-st.sidebar.write("Student：XiaoYang Zou")
-st.sidebar.write("Email：xiaoyang.zou@efrei.net")
-st.sidebar.write("Data source：")
-st.sidebar.write("https://www.kaggle.com/datasets/ayeshaseherr/student-performance/data")
-st.sidebar.write("github URL:")
-

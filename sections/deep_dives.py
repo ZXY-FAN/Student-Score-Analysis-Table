@@ -1,7 +1,6 @@
 #深度分析
 import streamlit as st
 import pandas as pd
-import plotly.express as px
 from utils.viz import create_box_plot, create_scatter_plot, create_bar_chart
 
 #判断是分类数据还是数值数据
